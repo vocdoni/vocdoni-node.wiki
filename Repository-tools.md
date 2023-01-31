@@ -1,5 +1,5 @@
-- go mod tidy
+- `go mod tidy`
 for ordering and cleaning direct/indirect dependencies
 
 - remove unnecessary type conversions
-github.com/mdempsky/unconvert with its -apply flag
+[unconvert tool](github.com/mdempsky/unconvert) with its -apply flag
